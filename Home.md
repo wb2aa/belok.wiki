@@ -5,5 +5,5 @@
 Добавлен unit test "Fullerene"
 ### 2024-01-04
 Добавлен класс вращения в 3D Quaternion
-Это свой класс, не System.Numerics.Quaternion
+Это свой класс, не System.Numerics.Quaternion<br />
 Добавлены классы чтения PDB файла
