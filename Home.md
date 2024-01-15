@@ -4,8 +4,7 @@
 Выложены первые файлы.<br/>
 Добавлен unit test "Fullerene" для рисования фуллерена
 ### 2024-01-04
-Добавлен класс вращения в 3D Quaternion
-Это свой класс, не System.Numerics.Quaternion<br/>
+Добавлен класс "Quaternion" вращения в 3D. Это свой класс, не System.Numerics.Quaternion<br/>
 Добавлены классы чтения PDB файла<br/>
 Добавлен unit test "DodecahedronX3D" для рисования додекаэдра<br/>
 Добавлен unit test "Alignment" для совмещения в пространстве двух додекаэдров по грани
